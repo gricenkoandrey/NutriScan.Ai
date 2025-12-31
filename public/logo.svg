@@ -1,0 +1,36 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="bg-gradient" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+<stop offset="0%" stop-color="#34D399"/>
+<stop offset="100%" stop-color="#059669"/>
+</linearGradient>
+<filter id="shadow" x="0" y="0" width="512" height="512" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="8"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.15 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+</filter>
+</defs>
+
+<!-- Background: iOS Style Squircle -->
+<rect width="512" height="512" rx="120" fill="url(#bg-gradient)"/>
+
+<!-- Scan Frame Corners -->
+<path d="M140 180 V140 H180" stroke="white" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M372 180 V140 H332" stroke="white" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140 332 V372 H180" stroke="white" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M372 332 V372 H332" stroke="white" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- Central Leaf/Sparkle Symbol -->
+<path d="M256 180 C256 180 210 210 210 260 C210 295 235 320 256 320 C277 320 302 295 302 260 C302 210 256 180 256 180 Z" fill="white"/>
+<path d="M256 180 C256 180 280 160 300 160" stroke="white" stroke-width="16" stroke-linecap="round"/>
+
+<!-- Tech Sparkles -->
+<circle cx="340" cy="240" r="10" fill="white" fill-opacity="0.8"/>
+<circle cx="180" cy="280" r="6" fill="white" fill-opacity="0.6"/>
+
+</svg>
